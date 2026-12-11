@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TEMULNLAB8</title>
+</head>
+<body>
+<script> 
+    let utga = prompt();
+        console.log (utga.length);
+        console.log(utga[0]);
+    let count=0;
+    let newUG="";
+    for (let i=0; i<utga.length; i++){
+        if (utga[i] == "a") {
+            count += 1;
+        }
+        if (utga[i] == "b") {
+            newUG += "f";
+    }else{
+        newUG+= utga[i];
+    }
+}
+     console.log(newUG);
+     console.log("Ta garaas "+ count + "A oruulsan baina!!")
+
+    
+    const zuils = ["alim", "banan"];
+zuils.push("jimsh");
+console.log(zuils);
+
+zuils.push("usan uzem", "tsagaan toros");
+console.log(zuils); 
+const arr = ["a", "b", "c"];
+
+const x = arr.pop();
+
+console.log(x);
+console.log(arr); 
+</script>
+</body>
+</html>
